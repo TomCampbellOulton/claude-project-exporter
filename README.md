@@ -21,3 +21,7 @@ A small browser extension for Brave that exports a Claude project (instructions,
 - It relies on claude.ai's internal API, which may change and break it.
 - Check your export is complete. Some files may be skipped (see the browser console).
 - Exports can contain private information, so store and share them with care.
+
+## Credits
+
+The export script (`exporter.js`) comes from this Reddit post: [Need to export a Claude project? Here's how](https://www.reddit.com/r/ClaudeAI/comments/1wsgtjo/need_to_export_a_claude_project_heres_how/). Credit to its author.
