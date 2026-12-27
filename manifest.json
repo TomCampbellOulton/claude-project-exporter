@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Project Exporter",
+  "version": "1.0",
+  "description": "Exports a Claude project to a ZIP file.",
+  "content_scripts": [{
+    "matches": ["https://claude.ai/*"],
+    "js": ["zip.js", "exporter.js"],
+    "run_at": "document_idle"
+  }]
+}
